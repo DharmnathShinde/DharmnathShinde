@@ -4,11 +4,6 @@
 
 ## 🚀 [View my portfolio →](https://dharmnathshinde.github.io/portfolio/)
 
-### What I'm working on
-- **Freightnaut** (P99Soft): accounting and payments for logistics SaaS
-- **[Messora](https://messora.in)**: my Android app for finding mess and tiffin services, 500+ downloads
-- **[Code2Project](https://code2project.com)**: freelance web projects
-
 ### Tech stack
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS<br>
 **Backend:** Node.js, Express, REST APIs, Microservices<br>
